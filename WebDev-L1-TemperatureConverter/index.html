@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="enhancements.css">
+  <link rel="stylesheet" href="features.css">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -48,8 +49,15 @@
             <button class="convert-button" type="submit"><span>Convert temperature</span><span class="button-arrow" aria-hidden="true">↗</span></button>
           </form>
 
+          <div class="quick-values" aria-label="Try a sample temperature">
+            <span class="quick-values-label">QUICK VALUES</span>
+            <button type="button" data-value="0" data-unit="C">Ice point <b>0 °C</b></button>
+            <button type="button" data-value="72" data-unit="F">Room <b>72 °F</b></button>
+            <button type="button" data-value="373.15" data-unit="K">Boiling <b>373.15 K</b></button>
+          </div>
+
           <div class="results" id="results" aria-live="polite" aria-label="Converted temperatures">
-            <div class="results-heading"><span>YOUR READINGS</span><span class="result-status" id="result-status">AWAITING INPUT</span></div>
+            <div class="results-heading"><span>YOUR READINGS</span><div class="results-actions"><span class="result-status" id="result-status">AWAITING INPUT</span><button class="copy-button" id="copy-results" type="button" disabled>Copy</button></div></div>
             <div class="result-row" data-unit="C" style="--row-order:0"><span class="unit-name"><span class="unit-indicator celsius-dot"></span>Celsius</span><span class="result-value" id="result-c"><span class="value-dash">—</span><small>°C</small></span></div>
             <div class="result-row" data-unit="F" style="--row-order:1"><span class="unit-name"><span class="unit-indicator fahrenheit-dot"></span>Fahrenheit</span><span class="result-value" id="result-f"><span class="value-dash">—</span><small>°F</small></span></div>
             <div class="result-row" data-unit="K" style="--row-order:2"><span class="unit-name"><span class="unit-indicator kelvin-dot"></span>Kelvin</span><span class="result-value" id="result-k"><span class="value-dash">—</span><small>K</small></span></div>

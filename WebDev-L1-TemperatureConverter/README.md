@@ -12,6 +12,7 @@ A responsive Celsius, Fahrenheit, and Kelvin conversion tool built for **OIBSIP 
 - Animated background ambience, faster orbit lines, floating detail chips, heading accents, and count-up conversion values
 - Slightly larger type throughout the main interface for easier reading
 - Honors the operating system's reduced-motion preference
+- Includes one-tap sample temperatures and a button to copy all converted readings
 - Uses vanilla JavaScript and no inline event handlers
 
 ## Run locally
