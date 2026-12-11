@@ -1,6 +1,6 @@
 # Degree — Temperature Converter
 
-A responsive Celsius, Fahrenheit, and Kelvin conversion tool built for **OIBSIP Web Development & Designing, Level 1 Task 3**.
+A responsive Celsius, Fahrenheit, and Kelvin conversion tool built for **OIBSIP Web Development & Designing, Level 1 Task 3**. The interface uses a dark, glass-inspired instrument panel, warm metallic accents, animated orbital details, and motion-aware conversion results.
 
 ## Features
 
@@ -9,6 +9,8 @@ A responsive Celsius, Fahrenheit, and Kelvin conversion tool built for **OIBSIP 
 - Rejects blank, non-finite, and below-absolute-zero values with clear messages
 - Highlights the selected source scale and labels every result
 - Responsive layout with accessible labels and live result/error announcements
+- Animated background ambience, orbit lines, floating detail chips, and count-up conversion values
+- Honors the operating system's reduced-motion preference
 - Uses vanilla JavaScript and no inline event handlers
 
 ## Run locally

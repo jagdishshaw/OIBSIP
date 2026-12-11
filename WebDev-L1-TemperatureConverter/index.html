@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f6f2">
-  <meta name="description" content="A clear, quick temperature converter for Celsius, Fahrenheit, and Kelvin.">
-  <title>Degree — Temperature Converter</title>
+  <meta name="theme-color" content="#0b0e12">
+  <meta name="description" content="A refined, animated temperature converter for Celsius, Fahrenheit, and Kelvin.">
+  <title>Degree — Temperature, considered.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,38 +13,56 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="Degree home"><span class="brand-symbol">°</span> degree<span class="brand-period">.</span></a>
-    <div class="topbar-note"><span class="live-dot"></span> A little clarity, in any climate</div>
-    <a class="top-link" href="#converter">The converter <span aria-hidden="true">↘</span></a>
+    <a class="brand" href="#home" aria-label="Degree home"><span class="brand-mark">°</span><span>degree<span class="brand-period">.</span></span></a>
+    <div class="topbar-note"><span class="live-dot"></span><span>PRECISION, WITH A LITTLE WARMTH</span></div>
+    <a class="top-link" href="#converter">Open converter <span aria-hidden="true">↘</span></a>
   </header>
+
   <main id="home">
-    <section class="converter-shell" id="converter">
-      <div class="side-copy">
-        <p class="eyebrow">A small tool for a big world</p>
-        <h1>Find your<br><span>degree.</span></h1>
-        <p class="side-description">Three scales. One simple answer. Convert temperatures without doing the mental maths.</p>
-        <div class="side-foot"><span class="side-line"></span><span>CELSIUS<br>FAHRENHEIT<br>KELVIN</span></div>
+    <section class="hero" id="converter">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A study in temperature</p>
+        <h1>Every degree<br>has a <span>feeling.</span></h1>
+        <p class="hero-description">Move effortlessly between Celsius, Fahrenheit, and Kelvin. A thoughtful little instrument for a world measured in many ways.</p>
+        <div class="scale-list" aria-label="Available temperature units"><span><i class="scale-dot celsius-dot"></i>Celsius</span><span><i class="scale-dot fahrenheit-dot"></i>Fahrenheit</span><span><i class="scale-dot kelvin-dot"></i>Kelvin</span></div>
+        <div class="hero-foot"><span class="foot-rule"></span><span>DESIGNED FOR THE<br>ART OF GETTING IT RIGHT</span></div>
       </div>
-      <div class="converter-card">
-        <div class="card-head"><div><p class="card-kicker">Temperature converter</p><h2>Make a conversion</h2></div><span class="card-icon" aria-hidden="true">°</span></div>
-        <form id="converter-form" novalidate>
-          <label class="field-label" for="temperature">Your temperature</label>
-          <div class="input-row"><input id="temperature" name="temperature" type="number" inputmode="decimal" step="any" placeholder="e.g. 24" autocomplete="off" aria-describedby="input-error"><label class="visually-hidden" for="from-unit">Input unit</label><select id="from-unit" name="from-unit"><option value="C">°C</option><option value="F">°F</option><option value="K">K</option></select></div>
-          <p class="field-error" id="input-error" role="alert" aria-live="polite"></p>
-          <button class="convert-button" type="submit">Convert temperature <span aria-hidden="true">↗</span></button>
-        </form>
-        <div class="results" id="results" aria-live="polite" aria-label="Converted temperatures">
-          <div class="results-heading"><span>Converted values</span><span class="result-status" id="result-status">READY WHEN YOU ARE</span></div>
-          <div class="result-row" data-unit="C"><span class="unit-name"><span class="unit-dot dot-c"></span>Celsius</span><span class="result-value" id="result-c">—<small> °C</small></span></div>
-          <div class="result-row" data-unit="F"><span class="unit-name"><span class="unit-dot dot-f"></span>Fahrenheit</span><span class="result-value" id="result-f">—<small> °F</small></span></div>
-          <div class="result-row" data-unit="K"><span class="unit-name"><span class="unit-dot dot-k"></span>Kelvin</span><span class="result-value" id="result-k">—<small> K</small></span></div>
-        </div>
-        <p class="formula-note"><span>✳</span> Every reading starts somewhere. Absolute zero is the limit.</p>
+
+      <div class="instrument-wrap">
+        <div class="orbit orbit-outer" aria-hidden="true"></div>
+        <div class="orbit orbit-inner" aria-hidden="true"></div>
+        <div class="orbit-node node-top" aria-hidden="true"></div>
+        <div class="orbit-node node-side" aria-hidden="true"></div>
+        <article class="instrument-card">
+          <div class="card-topline"><span>DEGREE / 001</span><span class="live-badge"><i></i> READY</span></div>
+          <div class="card-heading"><div><p class="card-kicker">Temperature converter</p><h2>Find your measure.</h2></div><div class="card-emblem" aria-hidden="true"><span>°</span><i></i></div></div>
+
+          <form id="converter-form" novalidate>
+            <label class="field-label" for="temperature">ENTER A TEMPERATURE</label>
+            <div class="input-row"><input id="temperature" name="temperature" type="number" inputmode="decimal" step="any" placeholder="24" autocomplete="off" aria-describedby="input-error"><label class="visually-hidden" for="from-unit">Input unit</label><select id="from-unit" name="from-unit"><option value="C">°C</option><option value="F">°F</option><option value="K">K</option></select></div>
+            <p class="field-error" id="input-error" role="alert" aria-live="polite"></p>
+            <button class="convert-button" type="submit"><span>Convert temperature</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+          </form>
+
+          <div class="results" id="results" aria-live="polite" aria-label="Converted temperatures">
+            <div class="results-heading"><span>YOUR READINGS</span><span class="result-status" id="result-status">AWAITING INPUT</span></div>
+            <div class="result-row" data-unit="C" style="--row-order:0"><span class="unit-name"><span class="unit-indicator celsius-dot"></span>Celsius</span><span class="result-value" id="result-c"><span class="value-dash">—</span><small>°C</small></span></div>
+            <div class="result-row" data-unit="F" style="--row-order:1"><span class="unit-name"><span class="unit-indicator fahrenheit-dot"></span>Fahrenheit</span><span class="result-value" id="result-f"><span class="value-dash">—</span><small>°F</small></span></div>
+            <div class="result-row" data-unit="K" style="--row-order:2"><span class="unit-name"><span class="unit-indicator kelvin-dot"></span>Kelvin</span><span class="result-value" id="result-k"><span class="value-dash">—</span><small>K</small></span></div>
+          </div>
+          <div class="card-footer"><span class="footer-star">✳</span><span>Absolute zero is the beginning of the scale.</span><span class="footer-index">01 / 03</span></div>
+        </article>
+        <div class="floating-chip chip-one"><span class="chip-icon">↗</span><span><b>3 SCALES</b><small>ONE CLEAR ANSWER</small></span></div>
+        <div class="floating-chip chip-two"><span class="temperature-glyph">✳</span><span><b>−273.15 °C</b><small>ABSOLUTE ZERO</small></span></div>
       </div>
-      <div class="shell-index">TOOL NO. 01 <span>·</span> MADE FOR EVERYDAY CURIOSITY</div>
+      <div class="hero-index"><span>AN EVERYDAY INSTRUMENT</span><span>SCROLL TO EXPLORE &nbsp; ↓</span></div>
     </section>
-    <footer class="page-footer"><span>© 2026 Degree</span><span>Simple things, thoughtfully made.</span><a href="#home">Back to top ↑</a></footer>
+
+    <section class="principle" aria-label="Design principle"><span class="principle-label">A NOTE ON PRECISION</span><p>Different scales.<br><em>The same world.</em></p><span class="principle-copy">Celsius for everyday life. Fahrenheit for familiar weather.<br>Kelvin for the language of science.</span></section>
+    <footer class="page-footer"><a class="footer-brand" href="#home">degree<span>.</span></a><span>© 2026 Degree Studio</span><a href="#home">BACK TO THE TOP ↑</a></footer>
   </main>
 </body>
 </html>
