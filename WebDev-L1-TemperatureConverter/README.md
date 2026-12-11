@@ -9,7 +9,8 @@ A responsive Celsius, Fahrenheit, and Kelvin conversion tool built for **OIBSIP 
 - Rejects blank, non-finite, and below-absolute-zero values with clear messages
 - Highlights the selected source scale and labels every result
 - Responsive layout with accessible labels and live result/error announcements
-- Animated background ambience, orbit lines, floating detail chips, and count-up conversion values
+- Animated background ambience, faster orbit lines, floating detail chips, heading accents, and count-up conversion values
+- Slightly larger type throughout the main interface for easier reading
 - Honors the operating system's reduced-motion preference
 - Uses vanilla JavaScript and no inline event handlers
 

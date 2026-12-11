@@ -1,0 +1,40 @@
+/* Type scale and motion refinements */
+body{font-size:15px}
+.hero h1{font-size:clamp(58px,6.5vw,88px);animation:title-arrive 1.05s .18s cubic-bezier(.2,.7,.2,1) both}
+.hero h1:after{display:block;width:68px;height:2px;margin-top:20px;content:"";transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--gold-light),transparent);animation:line-arrive .8s .85s ease-out forwards}
+.hero-description{font-size:13px;max-width:390px}
+.eyebrow{font-size:10px}
+.scale-list{font-size:10px;gap:20px}
+.scale-list span{animation:scale-arrive .6s both}
+.scale-list span:nth-child(1){animation-delay:.45s}.scale-list span:nth-child(2){animation-delay:.58s}.scale-list span:nth-child(3){animation-delay:.71s}
+.instrument-card{animation-duration:5.2s}
+.card-heading h2{font-size:21px}
+.card-kicker,.field-label{font-size:9px}
+.input-row input{font-size:23px}
+.input-row select{font-size:13px}
+.convert-button{font-size:10px}
+.results-heading{font-size:9px}
+.result-status{font-size:8px}
+.result-row{min-height:45px}
+.unit-name{font-size:10px}
+.result-value{font-size:14px}
+.result-value small{font-size:9px}
+.floating-chip b{font-size:9px}.floating-chip small{font-size:7px}
+.principle p{font-size:27px}
+.principle-copy{font-size:10px}
+.footer-brand{font-size:13px}
+.page-footer{font-size:8px}
+.orbit-outer{animation-duration:34s}
+.orbit-inner{animation-duration:27s}
+.ambient-one{animation-duration:13s}.ambient-two{animation-duration:16s}
+.floating-chip{animation-duration:3.7s}
+.result-row.is-revealing{animation-duration:.62s}
+.convert-button:before{animation:button-sheen 5.5s ease-in-out infinite 1.2s}
+@keyframes title-arrive{from{opacity:0;transform:translateY(15px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes line-arrive{to{transform:scaleX(1)}}
+@keyframes scale-arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes button-sheen{0%,72%,100%{transform:translateX(-120%)}84%{transform:translateX(120%)}}
+@media(max-width:900px){.hero h1{font-size:clamp(58px,6.7vw,88px)}}
+@media(max-width:720px){.hero h1{font-size:clamp(58px,12.5vw,80px)}.hero-description{font-size:13px}.instrument-wrap{transform:scale(.94)}.card-heading h2{font-size:20px}}
+@media(max-width:430px){.hero h1{font-size:58px}.hero-description{font-size:12px}.scale-list{font-size:9px;gap:15px}.instrument-wrap{transform:scale(.9)}.instrument-card{padding-left:20px;padding-right:20px}.card-heading h2{font-size:19px}.unit-name{font-size:9px}.result-value{font-size:13px}.principle p{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.hero h1,.hero h1:after,.scale-list span,.convert-button:before{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}}
