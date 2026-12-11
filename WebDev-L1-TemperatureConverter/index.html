@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <meta name="description" content="A clear, quick temperature converter for Celsius, Fahrenheit, and Kelvin.">
+  <title>Degree — Temperature Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Degree home"><span class="brand-symbol">°</span> degree<span class="brand-period">.</span></a>
+    <div class="topbar-note"><span class="live-dot"></span> A little clarity, in any climate</div>
+    <a class="top-link" href="#converter">The converter <span aria-hidden="true">↘</span></a>
+  </header>
+  <main id="home">
+    <section class="converter-shell" id="converter">
+      <div class="side-copy">
+        <p class="eyebrow">A small tool for a big world</p>
+        <h1>Find your<br><span>degree.</span></h1>
+        <p class="side-description">Three scales. One simple answer. Convert temperatures without doing the mental maths.</p>
+        <div class="side-foot"><span class="side-line"></span><span>CELSIUS<br>FAHRENHEIT<br>KELVIN</span></div>
+      </div>
+      <div class="converter-card">
+        <div class="card-head"><div><p class="card-kicker">Temperature converter</p><h2>Make a conversion</h2></div><span class="card-icon" aria-hidden="true">°</span></div>
+        <form id="converter-form" novalidate>
+          <label class="field-label" for="temperature">Your temperature</label>
+          <div class="input-row"><input id="temperature" name="temperature" type="number" inputmode="decimal" step="any" placeholder="e.g. 24" autocomplete="off" aria-describedby="input-error"><label class="visually-hidden" for="from-unit">Input unit</label><select id="from-unit" name="from-unit"><option value="C">°C</option><option value="F">°F</option><option value="K">K</option></select></div>
+          <p class="field-error" id="input-error" role="alert" aria-live="polite"></p>
+          <button class="convert-button" type="submit">Convert temperature <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="results" id="results" aria-live="polite" aria-label="Converted temperatures">
+          <div class="results-heading"><span>Converted values</span><span class="result-status" id="result-status">READY WHEN YOU ARE</span></div>
+          <div class="result-row" data-unit="C"><span class="unit-name"><span class="unit-dot dot-c"></span>Celsius</span><span class="result-value" id="result-c">—<small> °C</small></span></div>
+          <div class="result-row" data-unit="F"><span class="unit-name"><span class="unit-dot dot-f"></span>Fahrenheit</span><span class="result-value" id="result-f">—<small> °F</small></span></div>
+          <div class="result-row" data-unit="K"><span class="unit-name"><span class="unit-dot dot-k"></span>Kelvin</span><span class="result-value" id="result-k">—<small> K</small></span></div>
+        </div>
+        <p class="formula-note"><span>✳</span> Every reading starts somewhere. Absolute zero is the limit.</p>
+      </div>
+      <div class="shell-index">TOOL NO. 01 <span>·</span> MADE FOR EVERYDAY CURIOSITY</div>
+    </section>
+    <footer class="page-footer"><span>© 2026 Degree</span><span>Simple things, thoughtfully made.</span><a href="#home">Back to top ↑</a></footer>
+  </main>
+</body>
+</html>
