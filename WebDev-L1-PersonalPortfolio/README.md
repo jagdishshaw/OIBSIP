@@ -45,4 +45,5 @@ The portfolio uses relative paths and can be served as a static site. See the re
 
 ## Screenshot
 
-![Desktop screenshot](screenshots/desktop.png)
+![Desktop screenshot](screenshots/JagdishShaw_Task2.png)
+

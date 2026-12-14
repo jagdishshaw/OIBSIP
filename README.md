@@ -18,3 +18,12 @@ Each project has its own README with features and a demo checklist. Open its `in
 4. Push this folder structure to the public GitHub repository named `OIBSIP`.
 5. Post/link each demo video on LinkedIn, tag Oasis Infobyte, include `#oasisinfobyte`, and complete peer evaluation as described in the internship task list.
 6. Submit the repository link through the official Task Submission Form when it opens.
+
+## Submission details
+
+- Repository: [github.com/jagdishshaw/OIBSIP](https://github.com/jagdishshaw/OIBSIP)
+- Submit through the official Oasis Infobyte submission form only; include the repository link and a live demo link if one is available.
+- Keep the required project folder names listed above. Use `JagdishShaw_Task1`, `JagdishShaw_Task2`, and `JagdishShaw_Task3` as the filename bases for task evidence such as screenshots and walkthrough videos.
+- Each task README documents the project and links its desktop screenshot. Walkthrough videos still need to be recorded with the required 2-second title card.
+
+

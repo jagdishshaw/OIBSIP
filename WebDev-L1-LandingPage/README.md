@@ -26,4 +26,5 @@ Show the navigation links, scroll through all sections, use the email call to ac
 
 ## Screenshot
 
-![Desktop screenshot](screenshots/desktop.png)
+![Desktop screenshot](screenshots/JagdishShaw_Task1.png)
+
