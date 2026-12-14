@@ -2,6 +2,14 @@
 
 This repository contains the three Level 1 web development projects as separate folders.
 
+**[Open all three live projects](https://oibsip-showcase.onrender.com)**
+
+The live page is a simple menu. Choose a card to try the landing page, personal portfolio, or temperature converter. You can also open each project directly:
+
+- [Task 1 — Landing Page](https://oibsip-showcase.onrender.com/WebDev-L1-LandingPage/)
+- [Task 2 — Personal Portfolio](https://oibsip-showcase.onrender.com/WebDev-L1-PersonalPortfolio/)
+- [Task 3 — Temperature Converter](https://oibsip-showcase.onrender.com/WebDev-L1-TemperatureConverter/)
+
 | Task | Folder | Main technologies |
 |---|---|---|
 | Task 1 — Landing Page | `WebDev-L1-LandingPage/` | HTML, CSS |
