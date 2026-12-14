@@ -1,6 +1,16 @@
-# Jagdish Shaw portfolio
+# Jagdish Shaw — Personal Portfolio
 
-Static, dependency-free portfolio site. All content and assets use relative paths so the folder can be deployed directly to GitHub Pages or Vercel.
+A responsive personal portfolio built for **OIBSIP Web Development & Designing, Level 1 Task 2**. It presents my background, skills, projects, and contact information using HTML, CSS, and vanilla JavaScript.
+
+## Task 2 features
+
+- **Profile and role:** introduces Jagdish Shaw as an aspiring software developer, with a profile photo and initials fallback.
+- **About:** summarizes my computer science studies and interests in building web, backend, and security projects.
+- **Skills:** displays skills in a visual grid, grouped by language, frontend, backend/data, and tools.
+- **Projects:** shows GitHub repository cards with descriptions and links. The page loads public repositories and uses the curated entries in `data.js` if GitHub’s API is unavailable.
+- **Contact:** provides my name, email link, and a name/email/message form that opens a prefilled email draft.
+- **Navigation:** links to the page sections with smooth scrolling.
+- **Responsive design:** adapts the navigation, hero, cards, and content layout for mobile screens.
 
 ## Run locally
 
@@ -10,26 +20,25 @@ From this folder, run:
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Then visit `http://localhost:8000`. On Windows, `start-local.bat` also starts the server and opens the page.
 
-On Windows, you can also double-click `start-local.bat` to start the server and open the site. Keep the terminal window open while viewing it.
+## Demo checklist
 
-## Update your details
+1. Show the profile, role, and avatar in the hero section.
+2. Use the navigation to visit About, Education, Skills, Projects, Certificates, and Contact.
+3. Show at least two project cards and open a GitHub project link.
+4. Enter a name, email, and message in the contact form to show the prefilled email draft. Do not send the draft during the demo.
+5. Resize to a mobile width and show the responsive navigation and sections.
 
-- Edit `data.js` for the role phrases, education, skill groups, and GitHub fallback repositories.
-- Edit `certificates.js` to add verified certificates. Each item can include `title`, `issuer`, `date`, and `url`.
-- Replace `assets/jagdish_shaw_resume.pdf` to update the downloadable resume.
-- Replace the image URL in `index.html` (`#profile-photo`) with another portrait; if it fails to load, the JS initials fallback appears.
-- Change the two-letter JS mark in `index.html` and `assets/js-mark.svg` if you want a different personal logo.
+For the required recording, begin with a 2-second title card showing **Jagdish Shaw**, **Web Development & Designing**, and **Task 2 — Personal Portfolio**.
 
-## GitHub projects
+## Update portfolio content
 
-The project section reads public repositories from GitHub's unauthenticated API at runtime. If the API is unavailable, a small curated list from `data.js` appears with links to the source repositories. Project cards do not claim a live demo unless GitHub provides a homepage URL.
+- Edit `data.js` for role phrases, education, skills, and fallback GitHub repositories.
+- Edit `certificates.js` to add verified certificate details.
+- Replace `assets/jagdish_shaw_resume.pdf` to update the resume.
+- Update the profile image URL in `index.html` if needed; the initials fallback appears if it fails to load.
 
-## Deploy to GitHub Pages
+## Deployment
 
-The included GitHub Actions workflow publishes the site whenever you push to `main`. In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**. After the first successful workflow run, the site will be available at `https://<your-github-username>.github.io/<repository-name>/` (or `https://<your-github-username>.github.io/` when the repository is named `<your-github-username>.github.io`).
-
-## Deploy to Vercel
-
-Import this folder/repository into Vercel as a static site. There is no build command; leave the output directory as the project root. Alternatively, drag the project folder into Vercel's deployment flow.
+The portfolio uses relative paths and can be served as a static site. See the repository README for the OIBSIP Level 1 project links and submission checklist.
