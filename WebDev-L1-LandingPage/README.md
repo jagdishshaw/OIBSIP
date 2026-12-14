@@ -23,3 +23,7 @@ Open `index.html` in a modern browser. The Google Fonts connection is optional; 
 ## Demo checklist
 
 Show the navigation links, scroll through all sections, use the email call to action, and resize the browser to a mobile width.
+
+## Screenshot
+
+![Desktop screenshot](screenshots/desktop.png)

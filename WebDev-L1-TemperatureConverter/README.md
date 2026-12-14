@@ -34,3 +34,7 @@ Open `index.html` in a modern browser. No build step or server is required. The 
 ## Demo checklist
 
 Try a normal value in each source unit, a negative value within range, an empty field, and a value below absolute zero. Show the converted results on both desktop and mobile widths.
+
+## Screenshot
+
+![Desktop screenshot](screenshots/desktop.png)

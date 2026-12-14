@@ -42,3 +42,7 @@ For the required recording, begin with a 2-second title card showing **Jagdish S
 ## Deployment
 
 The portfolio uses relative paths and can be served as a static site. See the repository README for the OIBSIP Level 1 project links and submission checklist.
+
+## Screenshot
+
+![Desktop screenshot](screenshots/desktop.png)
